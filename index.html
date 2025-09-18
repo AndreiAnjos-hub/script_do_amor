@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site do Amor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Quer namorar comigo?</h2>
+
+    <div class="botoes">
+      <button type="button" class="submit-btn_sim">Sim</button>
+      <button type="button" class="submit-btn_nao">Não</button>
+    </div>
+
+    <!-- Área para mostrar a mensagem -->
+    <div id="mensagem"></div>
+  </div>
+
+  <script>
+    const btnNao = document.querySelector(".submit-btn_nao");
+    const btnSim = document.querySelector(".submit-btn_sim");
+    const mensagem = document.getElementById("mensagem");
+
+    const msgAceitou = "😃 RONALDO!";
+
+    // Botão "Não" foge
+    btnNao.addEventListener("mouseover", () => {
+      const bodyWidth = window.innerWidth;
+      const bodyHeight = window.innerHeight;
+      const btnWidth = btnNao.offsetWidth;
+      const btnHeight = btnNao.offsetHeight;
+
+      const offsetX = Math.floor(Math.random() * (bodyWidth - btnWidth));
+      const offsetY = Math.floor(Math.random() * (bodyHeight - btnHeight));
+
+      btnNao.style.position = "absolute";
+      btnNao.style.left = `${offsetX}px`;
+      btnNao.style.top = `${offsetY}px`;
+    });
+
+    // Botão "Sim" mostra mensagem
+    btnSim.addEventListener("click", () => {
+      mensagem.textContent = msgAceitou;
+      mensagem.classList.add("mostrar");
+    });
+  </script>
+</body>
+</html>

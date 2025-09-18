@@ -1,0 +1,74 @@
+/* style.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.form-container {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #fff;
+}
+
+.form-container h2 {
+  margin-bottom: 40px;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+button {
+  padding: 12px 40px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+/* Botão SIM */
+.submit-btn_sim {
+  background: linear-gradient(to right, #4eb923, #27e040);
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.submit-btn_sim:hover {
+  background: linear-gradient(to left, #3cff00, #00ff2a);
+}
+
+/* Botão NÃO */
+.submit-btn_nao {
+  background: linear-gradient(to right, #940e0e, #d10404);
+  color: #fff;
+  transition: left 0.4s ease, top 0.4s ease;
+  position: relative; /* começa no centro */
+}
+
+/* Mensagem */
+#mensagem {
+  margin-top: 50px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+#mensagem.mostrar {
+  opacity: 1;
+}
